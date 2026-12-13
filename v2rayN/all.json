@@ -1,1 +1,43 @@
-[]
+[
+  {
+    "outboundTag": "direct",
+    "domain": [
+      "domain:ru",
+      "domain:su",
+      "domain:xn--p1ai",
+      "geosite:PRIVATE",
+      "geosite:YANDEX",
+      "geosite:VK",
+      "geosite:CATEGORY-BANK-RU",
+      "geosite:CATEGORY-GOV-RU",
+      "geosite:FACEBOOK",
+      "geosite:MOZILLA",
+      "geosite:ANDROID",
+      "keyword:google",
+      "geosite:CATEGORY-ADS",
+      "geosite:XIAOMI",
+      "geosite:ICLOUD",
+      "geosite:TWITCH",
+      "geosite:VRCDN",
+      "geosite:CATEGORY-GAMES",
+      "geosite:CDN77",
+      "geosite:CATEGORY-ADS-ALL",
+      "geosite:APPLE",
+      "geosite:MAILRU"
+    ],
+    "enabled": true,
+    "remarks": "direct"
+  },
+  {
+    "outboundTag": "direct",
+    "domainIP": [
+      "geoip:private",
+      "geoip:ru",
+      "geoip:RU-WHITELIST",
+      "geoip:FACEBOOK",
+      "geoip:YANDEX"
+    ],
+    "enabled": true,
+    "remarks": "direct"
+  }
+]
