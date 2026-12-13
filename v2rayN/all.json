@@ -1,6 +1,18 @@
 [
   {
     "outboundTag": "direct",
+    "ip": [
+      "geoip:private",
+      "geoip:ru",
+      "geoip:RU-WHITELIST",
+      "geoip:FACEBOOK",
+      "geoip:YANDEX"
+    ],
+    "enabled": true,
+    "remarks": "Прямые IP"
+  },
+  {
+    "outboundTag": "direct",
     "domain": [
       "domain:ru",
       "domain:su",
@@ -26,18 +38,12 @@
       "geosite:MAILRU"
     ],
     "enabled": true,
-    "remarks": "direct"
+    "remarks": "Прямые домены"
   },
   {
-    "outboundTag": "direct",
-    "domainIP": [
-      "geoip:private",
-      "geoip:ru",
-      "geoip:RU-WHITELIST",
-      "geoip:FACEBOOK",
-      "geoip:YANDEX"
-    ],
+    "outboundTag": "proxy",
+    "port": "0-65535",
     "enabled": true,
-    "remarks": "direct"
+    "remarks": "Остальное в прокси"
   }
 ]
