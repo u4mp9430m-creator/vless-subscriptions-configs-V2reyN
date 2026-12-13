@@ -9,7 +9,7 @@
       "geoip:YANDEX"
     ],
     "enabled": true,
-    "remarks": "Прямые IP"
+    "remarks": "Приватные сети напрямую"
   },
   {
     "outboundTag": "direct",
@@ -38,7 +38,7 @@
       "geosite:MAILRU"
     ],
     "enabled": true,
-    "remarks": "Прямые домены"
+    "remarks": "Приватные домены напрямую"
   },
   {
     "outboundTag": "proxy",
